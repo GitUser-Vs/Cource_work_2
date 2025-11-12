@@ -3,6 +3,7 @@
 
 enum class Genre
 {
+    eUnknown=0, //default value
     eFiction,
     eScience,
     eTextbook,
