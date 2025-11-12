@@ -8,7 +8,7 @@ Book::Book()
     std::cout << "Book: Default constructor called." << std::endl;
 }
 
-// Constructor with parameters
+// Parameterized constructor
 Book::Book(int bookId, std::string title, std::string author, std::string isbn, std::string publisher,
     int publicationYear, Genre genre, int quantity, int available)
     : m_bookId(bookId), m_title(std::move(title)), m_author(std::move(author)), m_isbn(std::move(isbn)),
